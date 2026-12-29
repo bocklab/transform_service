@@ -29,9 +29,9 @@ def query_points(dataset, scale, locs):
     query_points[:,2] = locs[:,2] // downsample[2]
 
     bad_points = ((query_points < n5.domain.inclusive_min[0:3]) | (query_points > n5.domain.inclusive_max[0:3])).any(axis=1)
-    query_points[bad_points] = np.NaN
+    query_points[bad_points] = np.nan
 
-    error_value = np.NaN
+    error_value = np.nan
     if np.issubdtype(np.dtype(info["dtype"]), np.integer):
         # Return 0 for integers [otherwise, np.NaN maps to MAX_VALUE
         error_value = 0

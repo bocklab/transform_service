@@ -2,15 +2,15 @@
 import os
 
 # Number of cores used to parallel fetching of locations
-MaxWorkers = 16
+MaxWorkers = 8
 
 # Max number of locations per query
-MaxLocations = 10e9
+MaxLocations = 10e8
 
 # Number of chunks for each worker to read
 # Each chunk dimension is multiplied by this.
 # e.g. 4 will lead to 64 (4*4*4) chunks per worker
-CHUNK_MULTIPLIER = 1
+CHUNK_MULTIPLIER = 4
 
 DATASOURCES = {
     'test' : {
